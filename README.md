@@ -1,8 +1,9 @@
 
 # DashQuest: Algebra Adventures
 
-_Cross-platform iOS/Android mobile application built with Flutter, Flame 2D, and Firebase for FBLA Mobile Application Development 2025
-App awarded 3rd in Texas, presented at Nationals)._
+_Cross-platform iOS/Android mobile application built with Flutter, Flame 2D, and Firebase for FBLA Mobile Application Development 2025_
+
+_App awarded 3rd in Texas, presented at Nationals._
 
 https://github.com/user-attachments/assets/514e6c06-8f5f-431b-8867-e1cfbf9a090b
 
